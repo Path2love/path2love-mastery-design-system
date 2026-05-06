@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Alison Verge. Path2Love Mastery.</title>
+<link rel="stylesheet" href="../../colors_and_type.css">
+<link rel="stylesheet" href="../../components.css">
+<link rel="stylesheet" href="./site.css">
+<link rel="stylesheet" href="./pages.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel" src="./SiteHeader.jsx"></script>
+<script type="text/babel" src="./SiteFooter.jsx"></script>
+<script type="text/babel">
+function AboutPage() {
+  return (
+    <React.Fragment>
+      <SiteHeader />
+      <main>
+        <section className="about-hero" data-screen-label="About hero">
+          <div className="about-hero__inner">
+            <span className="p2l-eyebrow p2l-eyebrow--wine">ABOUT ALISON</span>
+            <h1 className="p2l-display" style={{marginTop: 18}}>I didn't plan to become a relationship coach.</h1>
+            <p>I came up the long way. Through the patterns I had to name in myself before I could help anyone else name theirs.</p>
+          </div>
+        </section>
+        <section className="about-body" data-screen-label="About body">
+          <article className="about-body__inner">
+            <p>For a long time, I thought I was the problem. I had built parts of my life I was proud of. The career, the friendships, the long list of personal projects I'd pushed through. The love part kept not landing the same way.</p>
+            <p>Different person, different timing, same moment. The same pullback. The same overgiving. The same wall.</p>
+            <p>I read every book. I did the therapy. I knew my attachment style by heart. None of it stopped the pattern from running the next time the moment landed.</p>
+            <blockquote className="about-body__pull">That's not a character flaw. That's a pattern.</blockquote>
+            <p>What changed it was a system. A method. A way of seeing the wiring underneath, not the surface story. Once I could name the pattern running the show, I could work with it instead of against it.</p>
+            <figure className="about-body__portrait">
+              <img src="../../assets/alison-professional.jpg" alt="Alison Verge" />
+              <figcaption>Alison Verge, Relationship Intelligence Coach.</figcaption>
+            </figure>
+            <h2 className="p2l-h2">What I do now.</h2>
+            <p>I work with accomplished, growth-driven adults who are tired of repeating the same cycles in love. Singles who keep meeting the same person in different bodies. Couples who slid from connected to coexisting. People who've done the inner work and want a method, a guide, and a room of people who get it.</p>
+            <p>The work is built on what I call L.O.V.E. Engineering. A four-phase system that runs from naming the pattern, to interrupting it in real time, to designing the partnership you actually want, to maintaining it for the long arc.</p>
+            <blockquote className="about-body__pull">The love life you want won't happen by accident.</blockquote>
+            <p>Most relationship coaching fails because it relies on exhausted willpower. Try harder. Communicate better. Be more vulnerable. The work I do upgrades the system instead. Pattern interrupts you can run in the moment. Nervous system practices that hold under pressure. Blueprints for who you actually want and how you want to be in a partnership.</p>
+            <h2 className="p2l-h2">Credentials and lineage.</h2>
+            <ul className="credentials">
+              <li>Trained in attachment-based and somatic relational work.</li>
+              <li>Founder of Love Mastery IQ, a membership platform for accomplished singles and couples.</li>
+              <li>Creator of the Relationship DNA Assessment and the L.O.V.E. Engineering method.</li>
+              <li>Working with private clients and groups since 2019.</li>
+            </ul>
+            <p style={{marginTop: 40}}>If any of this lands, the right next step is the free Relationship DNA Assessment. Eight minutes. Personalized blueprint. You keep the results whether you join anything else or not.</p>
+            <a href="index.html#dna" className="p2l-btn p2l-btn--primary p2l-btn--lg" style={{marginTop: 24}}>Take the DNA Assessment</a>
+          </article>
+        </section>
+      </main>
+      <SiteFooter />
+    </React.Fragment>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<AboutPage />);
+</script>
+</body>
+</html>

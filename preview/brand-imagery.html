@@ -1,0 +1,16 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Brand imagery</title><link rel="stylesheet" href="_shell.css">
+<style>
+  body{padding:0;margin:0;background:var(--p2l-warm-white);}
+  .grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:0;align-items:stretch;height:240px;}
+  .cell{position:relative;overflow:hidden;}
+  .cell img{width:100%;height:100%;object-fit:cover;display:block;}
+  .lbl{position:absolute;bottom:8px;left:8px;background:rgba(45,22,33,0.78);color:var(--p2l-warm-white);font-family:var(--p2l-font-body);font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:4px 8px;border-radius:2px;}
+</style>
+</head><body>
+<div class="grid">
+  <div class="cell"><img src="../assets/hero-sunset.png" alt="Heart sunset"><span class="lbl">Hero · golden hour</span></div>
+  <div class="cell"><img src="../assets/alison-headshot.jpg" alt="Alison headshot"><span class="lbl">Founder · headshot</span></div>
+  <div class="cell"><img src="../assets/alison-candid.png" alt="Alison candid"><span class="lbl">Editorial · inline</span></div>
+</div>
+</body></html>

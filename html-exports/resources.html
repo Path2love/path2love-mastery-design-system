@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources | Work With Me | Path2Love Mastery</title>
+  <meta name="description" content="Five ways in, from the free quiz to VIP 1:1. Bundles, kits, Love Mastery IQ membership, and custom coaching.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --p2l-wine: #691D33;
+      --p2l-teal: #0E6E75;
+      --p2l-gold: #C4975A;
+      --p2l-white: #FAF8F5;
+      --p2l-charcoal: #2D2D2D;
+      --space-sm: 12px;
+      --space-md: 16px;
+      --space-lg: 24px;
+      --space-xl: 32px;
+      --space-2xl: 48px;
+      --space-3xl: 64px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--p2l-charcoal);
+      line-height: 1.6;
+      background: var(--p2l-white);
+    }
+
+    /* HEADER NAV */
+    header {
+      padding: var(--space-lg);
+      border-bottom: 1px solid rgba(105, 29, 51, 0.1);
+    }
+
+    header nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header a {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      color: var(--p2l-wine);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    header nav ul {
+      list-style: none;
+      display: flex;
+      gap: var(--space-2xl);
+    }
+
+    header nav a {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.95rem;
+      color: var(--p2l-charcoal);
+      text-decoration: none;
+      opacity: 0.8;
+      transition: opacity 220ms;
+    }
+
+    header nav a:hover {
+      opacity: 1;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      padding: var(--space-3xl) var(--space-lg);
+      background: linear-gradient(180deg, var(--p2l-white) 0%, #FBF9F6 100%);
+      text-align: center;
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .p2l-eyebrow {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: var(--p2l-teal);
+      text-transform: uppercase;
+      margin-bottom: var(--space-md);
+    }
+
+    .p2l-display {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 6vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--p2l-wine);
+      margin: var(--space-lg) 0;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero-subtitle {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: 1.125rem;
+      color: var(--p2l-charcoal);
+      max-width: 720px;
+      margin: var(--space-lg) auto;
+      opacity: 0.9;
+    }
+
+    /* SECTION STYLES */
+    section {
+      padding: var(--space-3xl) var(--space-lg);
+    }
+
+    .p2l-h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.75rem, 5vw, 2.25rem);
+      font-weight: 700;
+      color: var(--p2l-wine);
+      margin-bottom: var(--space-2xl);
+      text-align: center;
+    }
+
+    .section-intro {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.125rem;
+      color: var(--p2l-teal);
+      text-align: center;
+      margin-bottom: var(--space-2xl);
+    }
+
+    /* OFFER CARD */
+    .offer-card {
+      max-width: 360px;
+      padding: var(--space-2xl);
+      background: var(--p2l-white);
+      border: 1px solid rgba(105, 29, 51, 0.1);
+      border-radius: 4px;
+      transition: all 220ms cubic-bezier(0.22, 0.61, 0.36, 1);
+      margin: 0 auto var(--space-2xl);
+    }
+
+    .offer-card:hover {
+      box-shadow: 0 8px 20px rgba(105, 29, 51, 0.08);
+      transform: translateY(-4px);
+    }
+
+    .offer-eyebrow {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      color: var(--p2l-teal);
+      text-transform: uppercase;
+      margin-bottom: var(--space-md);
+    }
+
+    .offer-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      color: var(--p2l-wine);
+      margin-bottom: var(--space-md);
+    }
+
+    .offer-card .subhead {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: 1rem;
+      color: var(--p2l-charcoal);
+      margin-bottom: var(--space-lg);
+      opacity: 0.9;
+    }
+
+    .offer-card ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: var(--space-lg);
+    }
+
+    .offer-card li {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: var(--p2l-charcoal);
+      padding-left: var(--space-lg);
+      position: relative;
+      margin-bottom: var(--space-md);
+    }
+
+    .offer-card li:before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.5em;
+      width: 5px;
+      height: 5px;
+      background-color: var(--p2l-gold);
+      border-radius: 50%;
+    }
+
+    .best-for {
+      font-size: 0.9rem;
+      color: var(--p2l-teal);
+      font-weight: 600;
+      margin-top: var(--space-lg);
+      padding-top: var(--space-lg);
+      border-top: 1px solid rgba(14, 110, 117, 0.2);
+    }
+
+    .price-block {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      color: var(--p2l-wine);
+      font-weight: 700;
+      margin: var(--space-lg) 0;
+    }
+
+    .p2l-btn {
+      padding: var(--space-md) var(--space-2xl);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 220ms cubic-bezier(0.22, 0.61, 0.36, 1);
+      text-decoration: none;
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+    }
+
+    .p2l-btn--primary {
+      background-color: var(--p2l-wine);
+      color: var(--p2l-white);
+    }
+
+    .p2l-btn--primary:hover {
+      background-color: #571028;
+      box-shadow: 0 8px 20px rgba(105, 29, 51, 0.2);
+      transform: translateY(-2px);
+    }
+
+    .p2l-btn--lg {
+      padding: 12px 24px;
+      font-size: 1rem;
+    }
+
+    /* COMPARISON TABLE */
+    .comparison-table {
+      max-width: 1000px;
+      margin: var(--space-3xl) auto;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+
+    thead {
+      background: var(--p2l-wine);
+      color: var(--p2l-white);
+    }
+
+    th, td {
+      padding: var(--space-md);
+      text-align: left;
+      border-bottom: 1px solid rgba(105, 29, 51, 0.1);
+    }
+
+    th {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    tbody tr:hover {
+      background: rgba(105, 29, 51, 0.02);
+    }
+
+    /* FAQ SECTION */
+    .faq-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      margin-bottom: var(--space-2xl);
+      border-bottom: 1px solid rgba(105, 29, 51, 0.1);
+      padding-bottom: var(--space-2xl);
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-question {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.125rem;
+      color: var(--p2l-wine);
+      font-weight: 700;
+      margin-bottom: var(--space-md);
+      cursor: pointer;
+    }
+
+    .faq-answer {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--p2l-charcoal);
+      opacity: 0.9;
+    }
+
+    /* CTA SECTION */
+    .cta-section {
+      padding: var(--space-3xl) var(--space-lg);
+      background: var(--p2l-wine);
+      color: var(--p2l-white);
+      text-align: center;
+    }
+
+    .cta-section h2 {
+      color: var(--p2l-white);
+      margin-bottom: var(--space-lg);
+    }
+
+    .cta-section .p2l-btn--primary {
+      background-color: var(--p2l-gold);
+      color: var(--p2l-wine);
+      width: auto;
+      max-width: 300px;
+    }
+
+    /* FOOTER */
+    .site-footer {
+      padding: var(--space-2xl) var(--space-lg);
+      background: var(--p2l-charcoal);
+      color: var(--p2l-white);
+      text-align: center;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .footer-nav {
+      display: flex;
+      justify-content: center;
+      gap: var(--space-2xl);
+      flex-wrap: wrap;
+      margin-bottom: var(--space-lg);
+    }
+
+    .footer-nav a {
+      color: var(--p2l-white);
+      text-decoration: none;
+      font-size: 0.95rem;
+      opacity: 0.85;
+      transition: opacity 220ms;
+    }
+
+    .footer-nav a:hover {
+      opacity: 1;
+    }
+
+    .copyright {
+      font-size: 0.875rem;
+      opacity: 0.7;
+      margin: 0;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      header nav {
+        flex-direction: column;
+        gap: var(--space-lg);
+      }
+
+      header nav ul {
+        flex-direction: column;
+        gap: var(--space-lg);
+        text-align: center;
+      }
+
+      table {
+        font-size: 0.85rem;
+      }
+
+      th, td {
+        padding: var(--space-md) var(--space-sm);
+      }
+
+      section {
+        padding: var(--space-2xl) var(--space-lg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <a href="homepage.html">Path2Love Mastery</a>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="waitlist.html">LMIQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <span class="p2l-eyebrow">FIVE WAYS IN</span>
+    <h1 class="p2l-display">Find the right level of support for where you are right now.</h1>
+    <p class="hero-subtitle">Whether you want a starting point or a full container, there is a path designed for you. The difference between them is depth, access, and speed.</p>
+  </section>
+
+  <!-- QUIZ SECTION -->
+  <section style="background: rgba(14, 110, 117, 0.03);">
+    <div style="max-width: 800px; margin: 0 auto;">
+      <h3 style="font-family: 'Playfair Display', serif; font-size: 1.25rem; color: var(--p2l-wine); margin-bottom: var(--space-lg);">Start here if you are not sure.</h3>
+      <h2 class="p2l-h2" style="text-align: left; font-size: 1.5rem;">The free Relationship DNA Assessment</h2>
+      <p style="font-size: 1rem; line-height: 1.6; margin-bottom: var(--space-lg);">
+        Tells you which pattern is running your love life on repeat, and which option makes sense for you. Most people start here. Your result is specific, not a vague personality type. It also tells you whether the Bundle, the Kit, or the LMIQ waitlist fits your moment.
+      </p>
+      <a href="homepage.html#dna" class="p2l-btn p2l-btn--primary p2l-btn--lg" style="width: auto; max-width: 250px; display: inline-block;">Take the free quiz</a>
+    </div>
+  </section>
+
+  <!-- OFFER 1: BUNDLE -->
+  <section>
+    <div class="offer-card">
+      <span class="offer-eyebrow">FOR CALLING IT IN</span>
+      <h3>The Love Manifestation Sanctuary Bundle</h3>
+      <p class="subhead">For when you are ready to call love in, not fix yourself into it.</p>
+      <p style="margin-bottom: var(--space-lg); font-size: 0.95rem;">What's inside:</p>
+      <ul>
+        <li>The Visualisation and Manifestation Worksheet</li>
+        <li>The 21-Day Manifestation Challenge workbook</li>
+        <li>50 Ask-ffirmations for Singles</li>
+        <li>50 Ask-ffirmations for Couples</li>
+        <li>50 AI Mega-Prompts for ChatGPT, Claude, and Gemini</li>
+        <li>Bonus: 24/7 access to the private virtual meditation room</li>
+      </ul>
+      <p class="best-for">Best for: You are already doing the work and you want daily, aspirational tools that keep the signal clear.</p>
+      <div class="price-block">$27</div>
+      <p style="font-size: 0.85rem; opacity: 0.7; margin-bottom: var(--space-lg);">one time</p>
+      <a href="#purchase-bundle" class="p2l-btn p2l-btn--primary p2l-btn--lg">Get the Bundle</a>
+    </div>
+  </section>
+
+  <!-- OFFER 2: KIT -->
+  <section style="background: rgba(200, 151, 90, 0.05);">
+    <div class="offer-card">
+      <span class="offer-eyebrow">FOR NAMING THE BLOCK</span>
+      <h3>The Love Block Breakthrough Kit</h3>
+      <p class="subhead">For when something is off and you want to name it, quietly, on your own time.</p>
+      <p style="margin-bottom: var(--space-lg); font-size: 0.95rem;">What's inside:</p>
+      <ul>
+        <li>Five workbooks total (four core + one bonus) that walk you through your primary block</li>
+        <li>Pattern-interrupt exercises you can use this week</li>
+        <li>A named, recognisable diagnosis you can act on, not another personality type</li>
+      </ul>
+      <p class="best-for">Best for: You know something is off. You are not ready for coaching yet. Start here and see what it surfaces.</p>
+      <div class="price-block">$47</div>
+      <p style="font-size: 0.85rem; opacity: 0.7; margin-bottom: var(--space-lg);">one time</p>
+      <a href="#purchase-kit" class="p2l-btn p2l-btn--primary p2l-btn--lg">Get the Kit</a>
+    </div>
+  </section>
+
+  <!-- OFFER 3: LMIQ -->
+  <section>
+    <h2 class="p2l-h2">Love Mastery IQ</h2>
+    <p style="text-align: center; font-family: 'Lora', serif; font-style: italic; font-size: 1.125rem; color: var(--p2l-wine); margin-bottom: var(--space-2xl);">Where Love Meets Intelligence.</p>
+
+    <div style="max-width: 900px; margin: 0 auto var(--space-3xl);">
+      <p style="font-size: 1rem; line-height: 1.6; margin-bottom: var(--space-lg);">
+        Most relationship coaching fails because it relies on exhausted willpower. Love Mastery IQ upgrades your system instead.
+      </p>
+      <p style="font-size: 1rem; line-height: 1.6; margin-bottom: var(--space-2xl); font-weight: 600; color: var(--p2l-wine);">
+        The only membership built for singles AND couples, in the same community, doing the same underlying work at different chapters.
+      </p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--space-2xl); margin-bottom: var(--space-3xl);">
+        <div style="padding: var(--space-2xl); background: rgba(14, 110, 117, 0.05); border-radius: 4px;">
+          <h4 style="font-family: 'Playfair Display', serif; color: var(--p2l-wine); font-size: 1.125rem; margin-bottom: var(--space-md);">Same pattern, different chapter.</h4>
+          <p style="font-size: 0.95rem; line-height: 1.6;">Attachment patterns run the same mechanism whether you are dating or a decade in. Singles see how their pattern plays out long-term. Couples remember what curiosity looked like.</p>
+        </div>
+        <div style="padding: var(--space-2xl); background: rgba(14, 110, 117, 0.05); border-radius: 4px;">
+          <h4 style="font-family: 'Playfair Display', serif; color: var(--p2l-wine); font-size: 1.125rem; margin-bottom: var(--space-md);">Pressure off.</h4>
+          <p style="font-size: 0.95rem; line-height: 1.6;">A mixed room normalises that love work is ongoing, not something you finish when you're coupled. Both singles and couples participate without shame.</p>
+        </div>
+        <div style="padding: var(--space-2xl); background: rgba(14, 110, 117, 0.05); border-radius: 4px;">
+          <h4 style="font-family: 'Playfair Display', serif; color: var(--p2l-wine); font-size: 1.125rem; margin-bottom: var(--space-md);">Real role modelling.</h4>
+          <p style="font-size: 0.95rem; line-height: 1.6;">Singles watching couples do repair work. Couples watching singles set standards. You learn from each other's phase.</p>
+        </div>
+      </div>
+
+      <div style="background: var(--p2l-gold); opacity: 0.15; padding: var(--space-2xl); border-radius: 4px; margin-bottom: var(--space-3xl);">
+        <p style="font-size: 1rem; color: var(--p2l-charcoal); line-height: 1.6; margin: 0;">
+          Opening Summer 2026. Waitlist members get first access to the first 100 Founding spots, locked at $47/mo for life.
+        </p>
+      </div>
+
+      <a href="waitlist.html" class="p2l-btn p2l-btn--primary p2l-btn--lg" style="width: auto; max-width: 250px; display: block; margin: 0 auto;">Join the Waitlist</a>
+    </div>
+  </section>
+
+  <!-- OFFER 4: VIP -->
+  <section style="background: rgba(196, 151, 90, 0.05);">
+    <div class="offer-card">
+      <span class="offer-eyebrow">BY APPLICATION ONLY</span>
+      <h3>VIP Custom 1:1</h3>
+      <p class="subhead">The highest level of support. Fully custom. Invitation-based.</p>
+      <p style="margin-bottom: var(--space-lg); font-size: 0.95rem;">What's included:</p>
+      <ul>
+        <li>A coaching programme designed around your specific situation</li>
+        <li>Custom built AI tools to accelerate your transformation</li>
+        <li>Private 1:1 sessions with Alison at a cadence that fits your life</li>
+        <li>Direct access between sessions for the moments that actually matter</li>
+        <li>Full Love Mastery IQ access included</li>
+        <li>A deep-dive Relationship DNA protocol built for you alone</li>
+      </ul>
+      <p class="best-for">Best for: You want the fastest, most personalised path. You have tried other approaches and you want a coach in your corner who sees the full picture.</p>
+      <div class="price-block">Custom pricing</div>
+      <p style="font-size: 0.85rem; opacity: 0.7; margin-bottom: var(--space-lg);">starting at $2,500+</p>
+      <a href="#apply-vip" class="p2l-btn p2l-btn--primary p2l-btn--lg">Apply for VIP</a>
+    </div>
+  </section>
+
+  <!-- COMPARISON TABLE -->
+  <section>
+    <h2 class="p2l-h2">At a Glance</h2>
+    <div class="comparison-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Free Quiz</th>
+            <th>Bundle $27</th>
+            <th>Kit $47</th>
+            <th>LMIQ $67/mo</th>
+            <th>VIP 1:1</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Your Primary Love Block</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>AI Coaching Tools</td>
+            <td>No</td>
+            <td>Manifestation</td>
+            <td>No</td>
+            <td>Full Library</td>
+            <td>Full + Custom</td>
+          </tr>
+          <tr>
+            <td>Alison Access</td>
+            <td>No</td>
+            <td>No</td>
+            <td>No</td>
+            <td>Monthly Q&A</td>
+            <td>Private Sessions</td>
+          </tr>
+          <tr>
+            <td>Community</td>
+            <td>No</td>
+            <td>Meditation Room</td>
+            <td>No</td>
+            <td>Full + Breakouts</td>
+            <td>Private + Community</td>
+          </tr>
+          <tr>
+            <td>L.O.V.E. Framework</td>
+            <td>Snapshot</td>
+            <td>Manifestation Layer</td>
+            <td>Pattern Layer</td>
+            <td>Full Curriculum</td>
+            <td>Custom Deep-Dive</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section style="background: rgba(14, 110, 117, 0.03);">
+    <h2 class="p2l-h2">Frequently Asked</h2>
+    <div class="faq-container">
+      <div class="faq-item">
+        <p class="faq-question">How do I know which option is right for me?</p>
+        <p class="faq-answer">Start with the free quiz. Your results will show you which pattern is most active for you right now, and we will point you at the best option based on what comes up. If you are still unsure, book a free 15-minute clarity call.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-question">Can I upgrade from one level to another?</p>
+        <p class="faq-answer">Yes. Most clients start with the Bundle, the Kit, or the LMIQ waitlist and move into VIP 1:1 when they are ready for deeper work. Money you have already invested applies as credit toward a higher tier.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-question">Is this only for singles?</p>
+        <p class="faq-answer">No. Roughly 40 percent of members are in relationships or marriages that need a reset. The L.O.V.E. Engineering framework works for both, and LMIQ is the only membership in this space built for singles AND couples in one community on purpose.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-question">I have already done therapy. How is this different?</p>
+        <p class="faq-answer">Therapy helps you understand the wound. This helps you build what comes next. Most members have done therapy and found it valuable, and they are ready for a system that bridges insight and action. This is not a replacement for therapy. It is the next step.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-question">How is this different from a dating coach?</p>
+        <p class="faq-answer">Most dating coaches teach you what to say. We go deeper. We help you name and clear the patterns that have you attracting the wrong people or sabotaging the right ones. The dating part gets easier because the internal wiring changes.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-question">What is the time commitment?</p>
+        <p class="faq-answer">The Bundle and the Kit are self-paced, about two to three hours of focused work each. Love Mastery IQ is designed for 30 to 60 minutes per week. VIP 1:1 is fully customised to your schedule and depth of work.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <h2>Not sure where to start?</h2>
+    <p style="margin-bottom: var(--space-2xl); font-size: 1.0625rem;">Take the free quiz and we'll point you at the right option.</p>
+    <a href="homepage.html#dna" class="p2l-btn p2l-btn--primary p2l-btn--lg">Take the Free Quiz</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <nav class="footer-nav">
+      <a href="about.html">About Alison</a>
+      <a href="resources.html">Resources</a>
+      <a href="waitlist.html">LMIQ Waitlist</a>
+      <a href="#contact">Contact</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#terms">Terms</a>
+    </nav>
+    <p class="copyright">
+      © Path2Love Mastery 2026. All rights reserved.
+    </p>
+  </footer>
+</body>
+
+</html>

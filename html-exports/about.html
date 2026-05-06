@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Alison Verge, Relationship Intelligence Coach | Path2Love Mastery</title>
+  <meta name="description" content="The story behind L.O.V.E. Engineering. Twenty years in corporate relationship management, a divorce, a chronic illness diagnosis, and the framework that changed everything.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --p2l-wine: #691D33;
+      --p2l-teal: #0E6E75;
+      --p2l-gold: #C4975A;
+      --p2l-white: #FAF8F5;
+      --p2l-charcoal: #2D2D2D;
+      --space-sm: 12px;
+      --space-md: 16px;
+      --space-lg: 24px;
+      --space-xl: 32px;
+      --space-2xl: 48px;
+      --space-3xl: 64px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--p2l-charcoal);
+      line-height: 1.6;
+      background: var(--p2l-white);
+    }
+
+    /* HEADER NAV */
+    header {
+      padding: var(--space-lg);
+      border-bottom: 1px solid rgba(105, 29, 51, 0.1);
+    }
+
+    header nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header a {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      color: var(--p2l-wine);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    header nav ul {
+      list-style: none;
+      display: flex;
+      gap: var(--space-2xl);
+    }
+
+    header nav a {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.95rem;
+      color: var(--p2l-charcoal);
+      text-decoration: none;
+      opacity: 0.8;
+      transition: opacity 220ms;
+    }
+
+    header nav a:hover {
+      opacity: 1;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      padding: var(--space-3xl) var(--space-lg);
+      background: linear-gradient(180deg, var(--p2l-white) 0%, #FBF9F6 100%);
+      text-align: center;
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .p2l-eyebrow {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: var(--p2l-gold);
+      text-transform: uppercase;
+      margin-bottom: var(--space-md);
+    }
+
+    .p2l-display {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 8vw, 3.5rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--p2l-wine);
+      margin: var(--space-lg) 0;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero-subtitle {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--p2l-charcoal);
+      max-width: 720px;
+      margin: var(--space-lg) auto;
+      opacity: 0.9;
+    }
+
+    /* CONTENT SECTION */
+    .about-section {
+      padding: var(--space-3xl) var(--space-lg);
+    }
+
+    .story-body {
+      max-width: 680px;
+      margin: 0 auto;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.8;
+    }
+
+    .story-block {
+      margin-bottom: var(--space-3xl);
+    }
+
+    .story-block p {
+      font-size: 1.0625rem;
+      margin-bottom: var(--space-lg);
+      opacity: 0.95;
+    }
+
+    .inline-portrait {
+      margin: var(--space-3xl) 0;
+      text-align: center;
+    }
+
+    .inline-portrait img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+      margin-bottom: var(--space-md);
+    }
+
+    .inline-portrait figcaption {
+      font-size: 0.95rem;
+      font-style: italic;
+      color: var(--p2l-teal);
+      opacity: 0.85;
+    }
+
+    .pull-quote {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--p2l-wine);
+      padding: var(--space-2xl);
+      margin: var(--space-2xl) 0;
+      border-left: 3px solid var(--p2l-gold);
+      background: rgba(196, 151, 90, 0.05);
+    }
+
+    /* CREDENTIALS SECTION */
+    .credentials-section {
+      padding: var(--space-3xl) var(--space-lg);
+      background: rgba(14, 110, 117, 0.03);
+    }
+
+    .credentials-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-3xl);
+      align-items: start;
+    }
+
+    .p2l-h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.75rem, 5vw, 2.25rem);
+      font-weight: 700;
+      color: var(--p2l-wine);
+      margin-bottom: var(--space-2xl);
+    }
+
+    .credentials-list {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .credentials-list li {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--p2l-charcoal);
+      padding-left: var(--space-lg);
+      position: relative;
+    }
+
+    .credentials-list li:before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.5em;
+      width: 6px;
+      height: 6px;
+      background-color: var(--p2l-teal);
+      border-radius: 50%;
+    }
+
+    .testimonial-card {
+      padding: var(--space-2xl);
+      border: 2px solid var(--p2l-gold);
+      background: var(--p2l-white);
+      border-radius: 4px;
+    }
+
+    .testimonial-card p {
+      font-family: 'Lora', serif;
+      font-style: italic;
+      font-size: 1rem;
+      line-height: 1.8;
+      color: var(--p2l-wine);
+      margin-bottom: var(--space-md);
+    }
+
+    .testimonial-attribution {
+      font-size: 0.95rem;
+      color: var(--p2l-teal);
+      font-weight: 600;
+    }
+
+    /* CTA SECTION */
+    .cta-section {
+      padding: var(--space-3xl) var(--space-lg);
+      background: var(--p2l-wine);
+      color: var(--p2l-white);
+      text-align: center;
+    }
+
+    .cta-section h2 {
+      color: var(--p2l-white);
+      margin-bottom: var(--space-lg);
+    }
+
+    .p2l-btn {
+      padding: var(--space-md) var(--space-2xl);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 220ms cubic-bezier(0.22, 0.61, 0.36, 1);
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .p2l-btn--primary {
+      background-color: var(--p2l-gold);
+      color: var(--p2l-wine);
+    }
+
+    .p2l-btn--primary:hover {
+      background-color: #E5A866;
+      box-shadow: 0 8px 20px rgba(196, 151, 90, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .p2l-btn--lg {
+      padding: 16px 32px;
+      font-size: 1.125rem;
+    }
+
+    /* FOOTER */
+    .site-footer {
+      padding: var(--space-2xl) var(--space-lg);
+      background: var(--p2l-charcoal);
+      color: var(--p2l-white);
+      text-align: center;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .footer-nav {
+      display: flex;
+      justify-content: center;
+      gap: var(--space-2xl);
+      flex-wrap: wrap;
+      margin-bottom: var(--space-lg);
+    }
+
+    .footer-nav a {
+      color: var(--p2l-white);
+      text-decoration: none;
+      font-size: 0.95rem;
+      opacity: 0.85;
+      transition: opacity 220ms;
+    }
+
+    .footer-nav a:hover {
+      opacity: 1;
+    }
+
+    .copyright {
+      font-size: 0.875rem;
+      opacity: 0.7;
+      margin: 0;
+    }
+
+    /* ACCESSIBILITY */
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .hero {
+        animation: none;
+      }
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      header nav {
+        flex-direction: column;
+        gap: var(--space-lg);
+      }
+
+      header nav ul {
+        flex-direction: column;
+        gap: var(--space-lg);
+        text-align: center;
+      }
+
+      .credentials-container {
+        grid-template-columns: 1fr;
+      }
+
+      .p2l-display {
+        font-size: clamp(1.75rem, 6vw, 2.5rem);
+      }
+
+      .about-section {
+        padding: var(--space-2xl) var(--space-lg);
+      }
+
+      .story-block p {
+        font-size: 1rem;
+      }
+
+      .pull-quote {
+        font-size: 1.125rem;
+        padding: var(--space-lg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <a href="homepage.html">Path2Love Mastery</a>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="waitlist.html">LMIQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <span class="p2l-eyebrow">THE STORY BEHIND THE SYSTEM</span>
+    <h1 class="p2l-display">I didn't plan to become a relationship coach.</h1>
+    <p class="hero-subtitle">I planned to stay married, keep climbing, and never deal with my patterns. Life had other ideas.</p>
+  </section>
+
+  <!-- STORY BODY -->
+  <section class="about-section">
+    <div class="story-body">
+      <!-- BLOCK 1 -->
+      <div class="story-block">
+        <h2 class="p2l-h2">The Corporate Years</h2>
+        <p>
+          For twenty years, I worked in corporate relationship management. I sat across from executives, negotiated complex deals, and held together stakeholder relationships that could make or break multi-million-dollar projects. I was good at it. Reading people, building trust, naming the thing nobody wanted to name.
+        </p>
+        <p>
+          What I did not realise was that I was doing all of that at work, while my marriage was quietly falling apart at home.
+        </p>
+      </div>
+
+      <div class="pull-quote">
+        The same patterns I managed in boardrooms were running my love life. I just could not see them yet.
+      </div>
+
+      <!-- BLOCK 2 -->
+      <div class="story-block">
+        <h2 class="p2l-h2">The Diagnoses, and the Rebuilding, and the Rebuilding Again</h2>
+        <p>
+          When my marriage ended, I thought that was rock bottom. Then my body joined the conversation.
+        </p>
+        <p>
+          The first diagnosis was Complex Regional Pain Syndrome. CRPS is the kind of condition that teaches you, painfully, how little you knew about your own nervous system. I did the work. I rebuilt. I came back.
+        </p>
+        <p>
+          Then, more than a decade later, Dysautonomia arrived. Picture a nervous system that reads every ordinary signal as a threat. Autonomic dysfunction. The kind of thing that strips away a version of you that you thought was solid. I had to fight my way back a second time. And a third. Because bodies like mine do not heal on a single, tidy timeline.
+        </p>
+        <p>
+          Each rebuild taught me something I could not have learned any other way. Your body is the first relationship you will ever have. If that one is not working, nothing else will either. And learning how to rebuild yourself, from the inside, more than once, becomes the most portable skill you carry. It is the same muscle you use to rebuild a love life.
+        </p>
+      </div>
+
+      <!-- BLOCK 3 -->
+      <div class="story-block">
+        <h2 class="p2l-h2">The Discovery</h2>
+        <p>
+          Recovery forced me to study everything. Attachment theory. Neuroscience. NLP. Somatic work. I went deep. Not because I was curious, though I was, but because I was desperate.
+        </p>
+        <p>
+          What I found was that the same patterns running my marriage had been running every significant relationship I had ever had. My attachment wiring, my conflict style, my protection mechanisms. They were not random. They were a system. A system I had never been taught to see, let alone change.
+        </p>
+      </div>
+
+      <div class="pull-quote">
+        Your patterns are not random. They are a system. And systems can be redesigned.
+      </div>
+
+      <!-- BLOCK 4 -->
+      <div class="story-block">
+        <h2 class="p2l-h2">Building the System</h2>
+        <p>
+          I took everything I learned and built what I wish had existed when I needed it. Not another self help book. Not another therapist who sees you once a week and sends you home alone. A system.
+        </p>
+        <p>
+          L.O.V.E. Engineering is the framework. AI coaching tools hold the in-between moments. Live expert labs and a private community hold the human side. Love Mastery IQ is the home for all of it.
+        </p>
+        <p>
+          It is for accomplished, growth-driven people who believe in doing the work, who have probably done the therapy, and who are tired of meeting the same moment in love no matter how much else they have figured out. Singles and couples, both.
+        </p>
+      </div>
+
+      <!-- BLOCK 5 -->
+      <div class="story-block">
+        <h2 class="p2l-h2">What I Believe</h2>
+        <p>
+          Love is not something you stumble into. Connection is not something you outsource to an app. "Just be yourself" is the worst advice anyone has ever given.
+        </p>
+        <p>
+          You would not build a house without a blueprint. You would not run a project without a plan. Your love life deserves the same care you bring to the rest of your life. Not more. Not less. The same.
+        </p>
+        <p>
+          That is what this is.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREDENTIALS -->
+  <section class="credentials-section">
+    <div class="credentials-container">
+      <div>
+        <h2 class="p2l-h2">Credentials and Training</h2>
+        <ul class="credentials-list">
+          <li>Relationship Intelligence Coach, creator of the L.O.V.E. Engineering framework</li>
+          <li>NLP Practitioner</li>
+          <li>Training in psychometric analysis, attachment theory, somatic experiencing</li>
+          <li>20+ years in corporate relationship management</li>
+          <li>Builder of the Love Mastery IQ coaching platform</li>
+          <li>Podcast host, Path2Love Mastery with Alison Verge, launching 2026</li>
+        </ul>
+      </div>
+      <div class="testimonial-card">
+        <p>
+          "Alison is the first coach who did not hand me another worksheet and call it progress. She handed me a mirror, then a blueprint. I stopped repeating the same pattern inside six months."
+        </p>
+        <p class="testimonial-attribution">
+          Client, Calgary
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <h2>Ready to build the relationship you actually want?</h2>
+    <p style="margin-bottom: var(--space-2xl); font-size: 1.0625rem;">Start with the free Relationship DNA Assessment or join the LMIQ waitlist for Summer 2026.</p>
+    <div style="display: flex; justify-content: center; gap: var(--space-lg); flex-wrap: wrap;">
+      <a href="homepage.html#dna" class="p2l-btn p2l-btn--primary p2l-btn--lg">Take the DNA Assessment</a>
+      <a href="waitlist.html" class="p2l-btn p2l-btn--primary p2l-btn--lg">Join the Waitlist</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <nav class="footer-nav">
+      <a href="about.html">About Alison</a>
+      <a href="resources.html">Resources</a>
+      <a href="waitlist.html">LMIQ Waitlist</a>
+      <a href="#contact">Contact</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#terms">Terms</a>
+    </nav>
+    <p class="copyright">
+      © Path2Love Mastery 2026. All rights reserved.
+    </p>
+  </footer>
+</body>
+
+</html>

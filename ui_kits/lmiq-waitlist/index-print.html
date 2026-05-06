@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Love Mastery IQ Waitlist — Print</title>
+<link rel="stylesheet" href="../../colors_and_type.css">
+<link rel="stylesheet" href="../../components.css">
+<link rel="stylesheet" href="./lmiq.css">
+<style>
+  /* ---------- PRINT-PRIMARY STYLES ---------- */
+  html, body { background: var(--p2l-warm-white); }
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  /* Drop sticky header for print so content starts at the top of page 1 */
+  .lmiq-header { position: static; backdrop-filter: none; background: var(--p2l-warm-white); }
+
+  /* The hero has a background image on ::before. Keep it but make sure it prints. */
+  .wait-hero, .section--deep, .waitlist-form, .tier--gold::before, .apps__phase-head {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Reduce hero vertical padding so the page-1 hero fits cleanly */
+  .wait-hero { padding: 80px 0 64px; }
+  .section { padding: 64px 0; }
+
+  /* Force grids to keep their layout in print */
+  .who-for__grid { grid-template-columns: 1fr 1fr !important; gap: 40px !important; }
+  .together__grid { grid-template-columns: 1fr 1fr !important; gap: 24px !important; }
+  .phases { grid-template-columns: repeat(4, 1fr) !important; gap: 18px !important; }
+  .apps__grid { grid-template-columns: repeat(3, 1fr) !important; gap: 16px !important; }
+  .pricing { grid-template-columns: 1fr 1fr !important; gap: 24px !important; }
+
+  /* Open all FAQ items for print */
+  .faq__item { border-bottom: 1px solid var(--p2l-rule); }
+  .faq__item summary::after { content: "" !important; }
+  .faq__item summary { cursor: default; }
+  .faq__item p { display: block !important; }
+
+  /* Hide the form's CTA button (no submit needed in print). Keep the form visible as a layout block. */
+  .waitlist-form button[type="submit"] { display: none; }
+  .waitlist-form .micro { display: none; }
+  .waitlist-form input { display: none; }
+
+  @media print {
+    @page { size: A4; margin: 14mm 12mm; }
+
+    html, body { background: var(--p2l-warm-white) !important; }
+
+    /* Page-break boundaries — let major sections breathe across pages */
+    .wait-hero,
+    .section,
+    .waitlist-form,
+    .lmiq-footer { break-inside: avoid-page; page-break-inside: avoid; }
+
+    /* Force breaks before pricing and form so they own a page */
+    .section.section--wine:has(.pricing) { break-before: page; page-break-before: always; }
+    .waitlist-form { break-before: page; page-break-before: always; }
+
+    /* Tighten internal blocks */
+    .wall__item,
+    .together__item,
+    .phase,
+    .app,
+    .tier,
+    .faq__item { break-inside: avoid; page-break-inside: avoid; }
+
+    /* No animations / transitions */
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+
+    /* Remove hover-only chrome */
+    .wait-hero .ctas { display: none; }
+    .lmiq-header__inner > a.p2l-btn { display: none; }
+  }
+</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel" src="./LmiqHeader.jsx"></script>
+<script type="text/babel" src="./WaitlistHero.jsx"></script>
+<script type="text/babel" src="./WhyExists.jsx"></script>
+<script type="text/babel" src="./WhoFor.jsx"></script>
+<script type="text/babel" src="./WallHasName.jsx"></script>
+<script type="text/babel" src="./WhyTogether.jsx"></script>
+<script type="text/babel" src="./LovePhases.jsx"></script>
+<script type="text/babel" src="./AppsGrid.jsx"></script>
+<script type="text/babel" src="./Pricing.jsx"></script>
+<script type="text/babel" src="./Faq.jsx"></script>
+<script type="text/babel" src="./WaitlistForm.jsx"></script>
+<script type="text/babel" src="./LmiqFooter.jsx"></script>
+<script type="text/babel" src="./App.jsx"></script>
+
+<script type="text/babel">
+  // Wait for React to render, fonts to load, then auto-print.
+  (async function () {
+    // Wait for the React tree to mount
+    const ready = () => document.querySelector('#root .lmiq-footer');
+    while (!ready()) await new Promise(r => setTimeout(r, 50));
+
+    // Force-open every FAQ <details>
+    document.querySelectorAll('.faq__item').forEach(d => d.setAttribute('open', ''));
+
+    // Wait for fonts
+    if (document.fonts && document.fonts.ready) {
+      try { await document.fonts.ready; } catch (e) {}
+    }
+
+    // Wait for images
+    const imgs = Array.from(document.images || []);
+    await Promise.all(imgs.map(img => img.complete ? null : new Promise(res => {
+      img.addEventListener('load', res, { once: true });
+      img.addEventListener('error', res, { once: true });
+    })));
+
+    // Safety delay for layout
+    await new Promise(r => setTimeout(r, 600));
+    window.print();
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+/* Preview-card shell — tiny, neutral. Each card renders directly without title/frame. */
+@import url('../colors_and_type.css');
+@import url('../components.css');
+
+html, body { margin: 0; background: var(--p2l-warm-white); }
+body {
+  font-family: var(--p2l-font-body);
+  color: var(--p2l-charcoal);
+  padding: 20px;
+}
+.card-row { display: flex; gap: 16px; flex-wrap: wrap; align-items: flex-start; }
+.lbl { font-family: var(--p2l-font-body); font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--p2l-ink-mute); }
+.mono { font-family: var(--p2l-font-mono, ui-monospace, monospace); font-size: 12px; color: var(--p2l-ink-mute); letter-spacing: 0; }
+.muted { color: var(--p2l-ink-mute); }
+.swatch-grid { display: grid; gap: 12px; }

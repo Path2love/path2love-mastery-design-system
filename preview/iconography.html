@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Iconography</title><link rel="stylesheet" href="_shell.css">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+  body{padding:24px;}
+  .row{display:flex;gap:22px;align-items:center;flex-wrap:wrap;}
+  .ic{display:flex;flex-direction:column;align-items:center;gap:6px;font-family:var(--p2l-font-body);font-size:11px;color:var(--p2l-ink-mute);letter-spacing:0;}
+  .ic svg{stroke:var(--p2l-wine);}
+  .ic.gold svg{stroke:var(--p2l-gold);}
+  .ic.charcoal svg{stroke:var(--p2l-charcoal);}
+  .lbl{font-family:var(--p2l-font-body);font-size:11px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--p2l-ink-mute);margin-bottom:8px;}
+</style>
+</head><body>
+<div class="lbl">Lucide · 1.5px stroke · wine / gold / charcoal</div>
+<div class="row">
+  <div class="ic"><i data-lucide="heart" width="22" height="22" stroke-width="1.5"></i>heart</div>
+  <div class="ic"><i data-lucide="sparkles" width="22" height="22" stroke-width="1.5"></i>sparkles</div>
+  <div class="ic"><i data-lucide="compass" width="22" height="22" stroke-width="1.5"></i>compass</div>
+  <div class="ic"><i data-lucide="message-circle" width="22" height="22" stroke-width="1.5"></i>chat</div>
+  <div class="ic gold"><i data-lucide="check" width="22" height="22" stroke-width="1.5"></i>check</div>
+  <div class="ic gold"><i data-lucide="quote" width="22" height="22" stroke-width="1.5"></i>quote</div>
+  <div class="ic charcoal"><i data-lucide="instagram" width="22" height="22" stroke-width="1.5"></i>instagram</div>
+  <div class="ic charcoal"><i data-lucide="youtube" width="22" height="22" stroke-width="1.5"></i>youtube</div>
+  <div class="ic charcoal"><i data-lucide="linkedin" width="22" height="22" stroke-width="1.5"></i>linkedin</div>
+  <div class="ic charcoal"><i data-lucide="mail" width="22" height="22" stroke-width="1.5"></i>mail</div>
+  <div class="ic charcoal"><i data-lucide="arrow-right" width="22" height="22" stroke-width="1.5"></i>arrow</div>
+</div>
+<script>lucide.createIcons();</script>
+</body></html>

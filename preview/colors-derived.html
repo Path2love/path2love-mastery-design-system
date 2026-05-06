@@ -1,0 +1,48 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Derived tints &amp; shades</title><link rel="stylesheet" href="_shell.css">
+<style>
+  body { padding: 22px; }
+  .grp { display: grid; grid-template-columns: 110px 1fr; align-items: center; gap: 14px; margin-bottom: 12px;}
+  .grp:last-child{margin-bottom:0;}
+  .grp .label { font-family: var(--p2l-font-body); font-weight: 600; font-size: 13px; color: var(--p2l-charcoal); }
+  .scale { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .s { border-radius: 6px; height: 44px; display: flex; align-items: flex-end; padding: 6px 8px; font-family: var(--p2l-font-mono, ui-monospace, monospace); font-size: 10px; letter-spacing: 0; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.04); }
+</style>
+</head><body>
+<div class="grp">
+  <div class="label">Wine</div>
+  <div class="scale">
+    <div class="s" style="background:#F4ECEE;color:#691D33">soft #F4ECEE</div>
+    <div class="s" style="background:#E8D5DA;color:#691D33">line #E8D5DA</div>
+    <div class="s" style="background:#691D33;color:#FAF8F5">base #691D33</div>
+    <div class="s" style="background:#4F1626;color:#FAF8F5">deep #4F1626</div>
+  </div>
+</div>
+<div class="grp">
+  <div class="label">Teal</div>
+  <div class="scale">
+    <div class="s" style="background:#E6F1F2;color:#0A555B">soft #E6F1F2</div>
+    <div class="s" style="background:#B7DCDF;color:#0A555B">line #B7DCDF</div>
+    <div class="s" style="background:#0E6E75;color:#FAF8F5">base #0E6E75</div>
+    <div class="s" style="background:#0A555B;color:#FAF8F5">deep #0A555B</div>
+  </div>
+</div>
+<div class="grp">
+  <div class="label">Gold</div>
+  <div class="scale">
+    <div class="s" style="background:#F4E9D6;color:#A87D44">soft #F4E9D6</div>
+    <div class="s" style="background:#E5CFA3;color:#A87D44">line #E5CFA3</div>
+    <div class="s" style="background:#C4975A;color:#FAF8F5">base #C4975A</div>
+    <div class="s" style="background:#A87D44;color:#FAF8F5">deep #A87D44</div>
+  </div>
+</div>
+<div class="grp">
+  <div class="label">Neutrals</div>
+  <div class="scale">
+    <div class="s" style="background:#FAF8F5;color:#2D2D2D;box-shadow:inset 0 0 0 1px #E5DED3">canvas #FAF8F5</div>
+    <div class="s" style="background:#F2EDE4;color:#2D2D2D">cream #F2EDE4</div>
+    <div class="s" style="background:#E5DED3;color:#2D2D2D">rule #E5DED3</div>
+    <div class="s" style="background:#2D2D2D;color:#FAF8F5">ink #2D2D2D</div>
+  </div>
+</div>
+</body></html>

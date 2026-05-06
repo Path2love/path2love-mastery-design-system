@@ -1,0 +1,286 @@
+/* ============================================================
+   Path2Love Mastery — Design Tokens
+   Brand Canon (2026-04-26): 4-color palette only.
+   Fonts: Playfair Display / Plus Jakarta Sans / Lora.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap');
+
+:root {
+  /* ---------- BRAND COLOURS (canon — only these 4) ---------- */
+  --p2l-wine:        #691D33;   /* primary — CTAs, headlines, hero panels */
+  --p2l-teal:        #0E6E75;   /* secondary — highlights, interactive */
+  --p2l-gold:        #C4975A;   /* accent — borders, badges, decorative */
+  --p2l-warm-white:  #FAF8F5;   /* canvas */
+
+  /* Body-text utility (NOT a brand colour — body copy on warm-white only) */
+  --p2l-charcoal:    #2D2D2D;
+
+  /* ---------- TINT / SHADE EXTENSIONS (derived only — for state, not new brand colours) ---------- */
+  --p2l-wine-deep:    #4F1626;  /* hover/pressed wine */
+  --p2l-wine-soft:    #F4ECEE;  /* wine-light section bg */
+  --p2l-wine-line:    #E8D5DA;  /* wine border on light */
+  --p2l-teal-deep:    #0A555B;  /* hover/pressed teal */
+  --p2l-teal-soft:    #E6F1F2;  /* teal-light hover bg */
+  --p2l-gold-deep:    #A87D44;  /* hover/pressed gold */
+  --p2l-gold-soft:    #F4E9D6;  /* gold-tinted bg */
+  --p2l-cream-deep:   #F2EDE4;  /* warm-white shade for cards on canvas */
+  --p2l-ink:          #1B1B1B;  /* near-black for max-contrast UI text */
+  --p2l-ink-mute:    #5C5650;   /* muted body / metadata */
+  --p2l-rule:        #E5DED3;   /* hairline rules on warm-white */
+
+  /* ---------- SEMANTIC COLOUR ROLES ---------- */
+  --p2l-bg:          var(--p2l-warm-white);
+  --p2l-bg-alt:      var(--p2l-wine-soft);     /* "wine-light" sections */
+  --p2l-bg-card:     #FFFFFF;                  /* card surfaces on warm-white */
+  --p2l-bg-deep:     var(--p2l-wine);          /* hero panels, dark bands */
+
+  --p2l-fg:          var(--p2l-charcoal);      /* default body */
+  --p2l-fg-muted:    var(--p2l-ink-mute);      /* metadata, captions */
+  --p2l-fg-display:  var(--p2l-wine);          /* headlines colour by default */
+  --p2l-fg-on-deep:  var(--p2l-warm-white);    /* text on wine surfaces */
+
+  --p2l-link:        var(--p2l-teal);
+  --p2l-link-hover:  var(--p2l-teal-deep);
+
+  --p2l-accent:      var(--p2l-gold);
+  --p2l-rule-color:  var(--p2l-rule);
+  --p2l-focus:       var(--p2l-teal);          /* 2px focus outline */
+
+  /* ---------- TYPE FAMILIES ---------- */
+  --p2l-font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --p2l-font-body:    'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --p2l-font-quote:   'Lora', Georgia, serif;
+  --p2l-font-mono:    'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+
+  /* ---------- TYPE SCALE (editorial, generous) ---------- */
+  --p2l-size-display: clamp(2.75rem, 5.2vw, 4.75rem);   /* hero H1 */
+  --p2l-size-h1:      clamp(2.25rem, 4.2vw, 3.5rem);
+  --p2l-size-h2:      clamp(1.75rem, 3.0vw, 2.5rem);
+  --p2l-size-h3:      clamp(1.375rem, 2.0vw, 1.75rem);
+  --p2l-size-h4:      1.25rem;
+  --p2l-size-lead:    1.25rem;     /* 20px subheads */
+  --p2l-size-body:    1.125rem;    /* 18px body — editorial */
+  --p2l-size-small:   1rem;        /* 16px secondary */
+  --p2l-size-caption: 0.875rem;    /* 14px metadata */
+  --p2l-size-eyebrow: 0.8125rem;   /* 13px tracked label */
+
+  --p2l-lh-display:   1.08;
+  --p2l-lh-heading:   1.15;
+  --p2l-lh-body:      1.7;        /* editorial breathing room */
+  --p2l-lh-tight:     1.4;
+
+  --p2l-tracking-eyebrow: 0.16em;
+  --p2l-tracking-button:  0.04em;
+  --p2l-tracking-tight:   -0.01em;
+
+  /* ---------- SPACING SCALE (4px base, 8px rhythm) ---------- */
+  --p2l-space-1:  4px;
+  --p2l-space-2:  8px;
+  --p2l-space-3:  12px;
+  --p2l-space-4:  16px;
+  --p2l-space-5:  24px;
+  --p2l-space-6:  32px;
+  --p2l-space-7:  48px;
+  --p2l-space-8:  64px;
+  --p2l-space-9:  96px;
+  --p2l-space-10: 128px;
+
+  /* Section vertical rhythm */
+  --p2l-section-y:        clamp(64px, 9vw, 128px);
+  --p2l-section-y-tight:  clamp(48px, 6vw, 80px);
+
+  /* Content widths */
+  --p2l-measure-prose:    680px;   /* editorial single-column */
+  --p2l-measure-wide:     1120px;  /* multi-column max */
+  --p2l-measure-page:     1200px;  /* outer container */
+
+  /* ---------- RADII ---------- */
+  --p2l-radius-xs: 2px;
+  --p2l-radius-sm: 4px;
+  --p2l-radius-md: 8px;     /* cards, inputs */
+  --p2l-radius-lg: 14px;    /* offer blocks */
+  --p2l-radius-xl: 24px;
+  --p2l-radius-pill: 999px;
+
+  /* ---------- BORDERS / SHADOWS ---------- */
+  --p2l-border-hairline: 1px solid var(--p2l-rule);
+  --p2l-border-gold:     1px solid var(--p2l-gold);
+  --p2l-border-gold-2:   2px solid var(--p2l-gold);
+  --p2l-border-wine:     1px solid var(--p2l-wine);
+
+  --p2l-shadow-xs: 0 1px 2px rgba(45, 22, 33, 0.06);
+  --p2l-shadow-sm: 0 2px 6px rgba(45, 22, 33, 0.06), 0 1px 2px rgba(45, 22, 33, 0.04);
+  --p2l-shadow-md: 0 8px 24px rgba(45, 22, 33, 0.08), 0 2px 6px rgba(45, 22, 33, 0.05);
+  --p2l-shadow-lg: 0 24px 48px rgba(45, 22, 33, 0.10), 0 6px 12px rgba(45, 22, 33, 0.06);
+  --p2l-shadow-inset: inset 0 0 0 1px var(--p2l-rule);
+
+  /* ---------- MOTION ---------- */
+  --p2l-ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --p2l-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --p2l-dur-fast:   150ms;
+  --p2l-dur-base:   220ms;
+  --p2l-dur-slow:   320ms;
+  --p2l-reveal:     opacity 320ms var(--p2l-ease-out);
+
+  /* ---------- BREAKPOINTS (reference values) ---------- */
+  --p2l-bp-mobile:  768px;
+  --p2l-bp-tablet:  1199px;
+  --p2l-bp-desktop: 1200px;
+}
+
+/* ============================================================
+   BASE / RESET
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--p2l-bg);
+  color: var(--p2l-fg);
+  font-family: var(--p2l-font-body);
+  font-size: var(--p2l-size-body);
+  line-height: var(--p2l-lh-body);
+  font-feature-settings: "kern", "liga", "calt";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+::selection { background: var(--p2l-wine); color: var(--p2l-warm-white); }
+
+:focus-visible {
+  outline: 2px solid var(--p2l-focus);
+  outline-offset: 3px;
+  border-radius: var(--p2l-radius-xs);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ============================================================
+   SEMANTIC TYPE CLASSES
+   ============================================================ */
+.p2l-eyebrow {
+  font-family: var(--p2l-font-body);
+  font-size: var(--p2l-size-eyebrow);
+  font-weight: 600;
+  letter-spacing: var(--p2l-tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--p2l-gold);
+}
+.p2l-eyebrow--teal { color: var(--p2l-teal); }
+.p2l-eyebrow--wine { color: var(--p2l-wine); }
+
+.p2l-display, h1.p2l-display {
+  font-family: var(--p2l-font-display);
+  font-weight: 600;
+  font-size: var(--p2l-size-display);
+  line-height: var(--p2l-lh-display);
+  letter-spacing: var(--p2l-tracking-tight);
+  color: var(--p2l-wine);
+  margin: 0 0 var(--p2l-space-5);
+  text-wrap: balance;
+}
+
+.p2l-h1 {
+  font-family: var(--p2l-font-display);
+  font-weight: 600;
+  font-size: var(--p2l-size-h1);
+  line-height: var(--p2l-lh-heading);
+  letter-spacing: var(--p2l-tracking-tight);
+  color: var(--p2l-wine);
+  margin: 0 0 var(--p2l-space-5);
+  text-wrap: balance;
+}
+
+.p2l-h2 {
+  font-family: var(--p2l-font-display);
+  font-weight: 600;
+  font-size: var(--p2l-size-h2);
+  line-height: var(--p2l-lh-heading);
+  color: var(--p2l-wine);
+  margin: 0 0 var(--p2l-space-4);
+  text-wrap: balance;
+}
+
+.p2l-h3 {
+  font-family: var(--p2l-font-display);
+  font-weight: 600;
+  font-size: var(--p2l-size-h3);
+  line-height: var(--p2l-lh-heading);
+  color: var(--p2l-wine);
+  margin: 0 0 var(--p2l-space-3);
+}
+
+.p2l-h4 {
+  font-family: var(--p2l-font-body);
+  font-weight: 700;
+  font-size: var(--p2l-size-h4);
+  line-height: var(--p2l-lh-tight);
+  color: var(--p2l-charcoal);
+  margin: 0 0 var(--p2l-space-3);
+  letter-spacing: -0.005em;
+}
+
+.p2l-lead {
+  font-family: var(--p2l-font-body);
+  font-size: var(--p2l-size-lead);
+  line-height: 1.55;
+  color: var(--p2l-charcoal);
+  font-weight: 400;
+  text-wrap: pretty;
+}
+
+.p2l-body {
+  font-family: var(--p2l-font-body);
+  font-size: var(--p2l-size-body);
+  line-height: var(--p2l-lh-body);
+  color: var(--p2l-charcoal);
+  text-wrap: pretty;
+}
+
+.p2l-small  { font-size: var(--p2l-size-small);  line-height: 1.55; }
+.p2l-caption{ font-size: var(--p2l-size-caption); color: var(--p2l-fg-muted); line-height: 1.5; }
+
+.p2l-quote {
+  font-family: var(--p2l-font-quote);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  line-height: 1.4;
+  color: var(--p2l-wine);
+  margin: var(--p2l-space-7) 0;
+  border-left: 2px solid var(--p2l-gold);
+  padding-left: var(--p2l-space-5);
+  text-wrap: balance;
+}
+
+.p2l-pull {
+  font-family: var(--p2l-font-quote);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.5rem, 2.4vw, 1.875rem);
+  line-height: 1.45;
+  color: var(--p2l-wine);
+  text-align: center;
+  max-width: 36ch;
+  margin: var(--p2l-space-8) auto;
+  text-wrap: balance;
+}
+
+.p2l-link {
+  color: var(--p2l-teal);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color var(--p2l-dur-fast) var(--p2l-ease-out);
+}
+.p2l-link:hover { color: var(--p2l-teal-deep); }

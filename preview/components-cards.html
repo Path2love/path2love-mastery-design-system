@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Cards</title><link rel="stylesheet" href="_shell.css">
+<style>
+  body{padding:22px;}
+  .row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;}
+  .p2l-card{padding:20px;}
+  .p2l-card h3{font-family:var(--p2l-font-display);font-weight:600;color:var(--p2l-wine);margin:0 0 6px;font-size:18px;line-height:1.2;}
+  .p2l-card p{margin:0;font-size:13px;line-height:1.55;color:var(--p2l-charcoal);}
+  .p2l-card .price{font-family:var(--p2l-font-display);color:var(--p2l-wine);font-size:24px;font-weight:600;margin-top:8px;}
+  .p2l-card--deep h3{color:var(--p2l-warm-white);}
+  .p2l-card--deep p{color:#F4ECEE;}
+</style>
+</head><body>
+<div class="row">
+  <div class="p2l-card">
+    <h3>Default card</h3>
+    <p>Hairline border, 14px radius, wine-tinted shadow.</p>
+  </div>
+  <div class="p2l-card p2l-card--gold">
+    <span class="p2l-badge" style="margin-bottom:8px;">VIP</span>
+    <h3>Gold-bordered</h3>
+    <p>Reserved for the VIP / premium tier.</p>
+  </div>
+  <div class="p2l-card p2l-card--wine">
+    <h3>Wine-light</h3>
+    <p>Used for emphasised offer blocks and inline breaks.</p>
+  </div>
+  <div class="p2l-card p2l-card--top-accent">
+    <h3>Top-rule accent</h3>
+    <p>2px wine on the top edge. Side stripes are banned.</p>
+  </div>
+  <div class="p2l-card p2l-card--deep">
+    <h3>Deep wine panel</h3>
+    <p>For hero panels and final-CTA bands.</p>
+  </div>
+  <div class="p2l-card">
+    <h3>With price</h3>
+    <p>Five PDFs plus one bonus.</p>
+    <div class="price">$27</div>
+  </div>
+</div>
+</body></html>

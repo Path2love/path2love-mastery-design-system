@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work with Alison. Path2Love Mastery.</title>
+<link rel="stylesheet" href="../../colors_and_type.css">
+<link rel="stylesheet" href="../../components.css">
+<link rel="stylesheet" href="./site.css">
+<link rel="stylesheet" href="./pages.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel" src="./SiteHeader.jsx"></script>
+<script type="text/babel" src="./SiteFooter.jsx"></script>
+<script type="text/babel">
+const offers = [
+  {
+    eyebrow: "FREE",
+    title: "Relationship DNA Assessment",
+    price: "Free.",
+    thumb: "Relationship DNA",
+    thumbCls: "",
+    body: "An 8-minute assessment that names the pattern running underneath your love life. You get a personalized blueprint, a custom action plan for your next 30 days, and a recommended starting place if you want to go deeper.",
+    bullets: ["Ten questions, eight minutes.", "Personalised pattern reveal.", "Custom 30-day action plan."],
+    cta: "Take the Assessment",
+    href: "index.html#dna",
+  },
+  {
+    eyebrow: "TOOLKIT - $97",
+    title: "Breakthrough Kit",
+    price: "$97.",
+    thumb: "Breakthrough Kit",
+    thumbCls: "offer-block__thumb--gold",
+    body: "A digital toolkit for the moment you've named your pattern and want a structured way to start interrupting it. Self-paced. Yours forever.",
+    bullets: [
+      "Pattern Interrupt Workbook with 12 nervous-system practices.",
+      "Avoidant-Pursuer field guide. What to say in the moment.",
+      "Boundary Scripts Library, 30 conversations written for you.",
+      "Audio: Three Conversations to Have With Yourself First.",
+    ],
+    cta: "Get the Breakthrough Kit",
+    href: "#",
+  },
+  {
+    eyebrow: "BUNDLE - $197",
+    title: "Sanctuary Bundle",
+    price: "$197.",
+    thumb: "Sanctuary Bundle",
+    thumbCls: "offer-block__thumb--wine",
+    body: "Everything in the Breakthrough Kit plus the Sanctuary practices. For the season where the priority is repair, regulation, and getting your nervous system out of survival mode so the rest of the work can land.",
+    bullets: [
+      "Everything in the Breakthrough Kit.",
+      "Sanctuary Practice Library, 21 days of guided sessions.",
+      "Quarterly check-in workbook for partners or solo use.",
+      "Lifetime access to all bundle updates.",
+    ],
+    cta: "Get the Sanctuary Bundle",
+    href: "#",
+  },
+  {
+    eyebrow: "MEMBERSHIP - WAITLIST",
+    title: "Love Mastery IQ",
+    price: "$47/mo. for life as a Founding 100.",
+    thumb: "Love Mastery IQ",
+    thumbCls: "offer-block__thumb--wine",
+    body: "The membership where accomplished singles and couples do the same underlying work in one community at different chapters of the arc. Opening Summer 2026. Waitlist members get first access to the Founding 100, locked at $47/mo for life.",
+    bullets: [
+      "Monthly live workshops with Alison.",
+      "Full L.O.V.E. Engineering curriculum, released in seasons.",
+      "Singles and couples cohorts that learn together.",
+      "Member-only office hours and pattern interrupt clinics.",
+    ],
+    cta: "Join the Waitlist",
+    href: "index.html#lmiq",
+  },
+  {
+    eyebrow: "PRIVATE - VIP DAY",
+    title: "Private VIP Intensive",
+    price: "By application.",
+    thumb: "VIP Intensive",
+    thumbCls: "offer-block__thumb--gold",
+    body: "A focused private container for the season where you need to move fast. One full day with Alison, end-to-end pattern reveal, mapped action plan, and 30 days of integration support after.",
+    bullets: [
+      "One pre-day intake and pattern interview.",
+      "Full day intensive, in person or remote.",
+      "30-day integration support and check-ins.",
+      "Custom relationship architecture document at the end.",
+    ],
+    cta: "Apply for an Intensive",
+    href: "#contact",
+    vip: true,
+  },
+];
+
+function WorkWithMePage() {
+  return (
+    <React.Fragment>
+      <SiteHeader />
+      <main>
+        <section className="wwm-hero" data-screen-label="WWM hero">
+          <div className="wwm-hero__inner">
+            <span className="p2l-eyebrow">WORK WITH ME</span>
+            <h1 className="p2l-h1" style={{marginTop: 18}}>Five ways to work together. One arc.</h1>
+            <p>Whether you've just named your pattern or you're ready to redesign the partnership around it, there's a starting place that fits the season you're in. Everything starts free with the Relationship DNA Assessment.</p>
+          </div>
+        </section>
+
+        <section className="offers-list" data-screen-label="Offers">
+          <div className="offers-list__inner">
+            {offers.map((o, i) => (
+              <article key={i} className={"offer-block" + (o.vip ? " offer-block--vip" : "")}>
+                <div className={"offer-block__thumb " + (o.thumbCls || "")}>{o.thumb}</div>
+                <div>
+                  <span className="eyebrow">{o.eyebrow}</span>
+                  <h2 className="p2l-h2">{o.title}</h2>
+                  <div className="price">{o.price}</div>
+                  <p>{o.body}</p>
+                  <ul>
+                    {o.bullets.map((b, j) => <li key={j}>{b}</li>)}
+                  </ul>
+                  <a href={o.href} className="p2l-btn p2l-btn--primary">{o.cta}</a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="compare" data-screen-label="Compare offers">
+          <div className="compare__inner">
+            <h2 className="p2l-h2">Which one is right for the season you're in.</h2>
+            <table className="compare__table">
+              <thead>
+                <tr>
+                  <th></th>
+                  <th>DNA Assessment</th>
+                  <th>Breakthrough Kit</th>
+                  <th>Sanctuary Bundle</th>
+                  <th>LMIQ</th>
+                  <th>VIP Intensive</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th>Best for</th><td>Naming the pattern.</td><td>Interrupting the pattern.</td><td>Repair and regulation.</td><td>Long-arc transformation.</td><td>Fast, high-context season.</td></tr>
+                <tr><th>Time commitment</th><td>8 minutes.</td><td>2 to 4 hours.</td><td>21 days.</td><td>Ongoing, 2 hrs/week.</td><td>One day plus 30 days.</td></tr>
+                <tr><th>Live access to Alison</th><td>No.</td><td>No.</td><td>No.</td><td>Yes, monthly.</td><td>Yes, full day.</td></tr>
+                <tr><th>Community</th><td>No.</td><td>No.</td><td>No.</td><td>Yes.</td><td>No.</td></tr>
+                <tr><th>Investment</th><td>Free.</td><td>$97.</td><td>$197.</td><td>$47/mo (Founding).</td><td>Application.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section className="wwm-faq" data-screen-label="WWM FAQ">
+          <div className="wwm-faq__inner">
+            <h2 className="p2l-h2">Common questions.</h2>
+            <details>
+              <summary>I've already done a lot of inner work. Will any of this be new?</summary>
+              <p>If you've read the books and done therapy, the Breakthrough Kit and LMIQ are designed for you specifically. They focus on the in-the-moment mechanics: how to interrupt a pattern as it's running, not just how to understand it after.</p>
+            </details>
+            <details>
+              <summary>Are the products and the membership for couples, singles, or both?</summary>
+              <p>All of them work for both. LMIQ is intentionally built so singles and couples learn alongside each other. The wiring is the same. The chapter is different.</p>
+            </details>
+            <details>
+              <summary>What if I'm not sure which one to start with?</summary>
+              <p>Start with the free Relationship DNA Assessment. The personalized result includes a recommended starting place based on the pattern that surfaces.</p>
+            </details>
+            <details>
+              <summary>What's the founding member rate for LMIQ?</summary>
+              <p>The first 100 members lock in $47/month for life. Waitlist members get first access. After founding, pricing moves up.</p>
+            </details>
+            <details>
+              <summary>Do you do refunds?</summary>
+              <p>Yes. Digital products carry a 14-day no-questions refund. LMIQ runs month to month with no contract. The VIP Intensive has its own application terms shared at the call.</p>
+            </details>
+          </div>
+        </section>
+      </main>
+      <SiteFooter />
+    </React.Fragment>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<WorkWithMePage />);
+</script>
+</body>
+</html>

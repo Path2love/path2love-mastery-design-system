@@ -1,0 +1,234 @@
+/* ============================================================
+   Path2Love Mastery — Components
+   Built on tokens from colors_and_type.css.
+   Editorial, restrained, warm.
+   ============================================================ */
+
+/* ----- BUTTONS ----------------------------------------------- */
+.p2l-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  font-family: var(--p2l-font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: var(--p2l-tracking-button);
+  line-height: 1;
+  padding: 16px 28px;
+  min-height: 48px;
+  border-radius: var(--p2l-radius-sm);
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background var(--p2l-dur-fast) var(--p2l-ease-out),
+              color var(--p2l-dur-fast) var(--p2l-ease-out),
+              border-color var(--p2l-dur-fast) var(--p2l-ease-out),
+              transform var(--p2l-dur-fast) var(--p2l-ease-out);
+  white-space: nowrap;
+}
+.p2l-btn:active { transform: translateY(1px); }
+
+/* Primary (wine) — main CTAs */
+.p2l-btn--primary {
+  background: var(--p2l-wine);
+  color: var(--p2l-warm-white);
+}
+.p2l-btn--primary:hover { background: var(--p2l-wine-deep); }
+
+/* Secondary (teal) — interactive, supporting */
+.p2l-btn--secondary {
+  background: var(--p2l-teal);
+  color: var(--p2l-warm-white);
+}
+.p2l-btn--secondary:hover { background: var(--p2l-teal-deep); }
+
+/* Ghost — outline only */
+.p2l-btn--ghost {
+  background: transparent;
+  color: var(--p2l-wine);
+  border-color: var(--p2l-wine);
+}
+.p2l-btn--ghost:hover {
+  background: var(--p2l-wine);
+  color: var(--p2l-warm-white);
+}
+
+/* Gold — VIP / accent only (rare, restrained) */
+.p2l-btn--gold {
+  background: transparent;
+  color: var(--p2l-wine);
+  border: 1.5px solid var(--p2l-gold);
+}
+.p2l-btn--gold:hover {
+  background: var(--p2l-gold);
+  color: var(--p2l-warm-white);
+  border-color: var(--p2l-gold);
+}
+
+/* Link-style button */
+.p2l-btn--link {
+  background: transparent;
+  color: var(--p2l-teal);
+  padding: 8px 0;
+  min-height: 0;
+  border-radius: 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  letter-spacing: 0;
+}
+.p2l-btn--link:hover { color: var(--p2l-teal-deep); }
+
+/* Sizes */
+.p2l-btn--lg { padding: 20px 36px; font-size: 1.0625rem; min-height: 56px; }
+.p2l-btn--sm { padding: 10px 18px; font-size: 0.9375rem; min-height: 40px; }
+
+/* ----- BADGES ------------------------------------------------ */
+.p2l-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  font-family: var(--p2l-font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  border-radius: var(--p2l-radius-pill);
+  background: var(--p2l-gold-soft);
+  color: var(--p2l-gold-deep);
+  border: 1px solid var(--p2l-gold);
+}
+.p2l-badge--wine { background: var(--p2l-wine-soft); color: var(--p2l-wine); border-color: var(--p2l-wine-line); }
+.p2l-badge--teal { background: var(--p2l-teal-soft); color: var(--p2l-teal-deep); border-color: rgba(14,110,117,0.25); }
+
+/* ----- CARDS ------------------------------------------------- */
+.p2l-card {
+  background: var(--p2l-bg-card);
+  border: var(--p2l-border-hairline);
+  border-radius: var(--p2l-radius-lg);
+  padding: var(--p2l-space-6);
+  transition: box-shadow var(--p2l-dur-base) var(--p2l-ease-out),
+              background var(--p2l-dur-base) var(--p2l-ease-out);
+}
+.p2l-card:hover { box-shadow: var(--p2l-shadow-md); }
+
+.p2l-card--gold {
+  border: 1.5px solid var(--p2l-gold);
+  background: var(--p2l-bg-card);
+}
+.p2l-card--wine {
+  background: var(--p2l-wine-soft);
+  border: 1px solid var(--p2l-wine-line);
+}
+.p2l-card--deep {
+  background: var(--p2l-wine);
+  border-color: transparent;
+  color: var(--p2l-warm-white);
+}
+.p2l-card--deep .p2l-h2,
+.p2l-card--deep .p2l-h3,
+.p2l-card--deep .p2l-eyebrow { color: var(--p2l-warm-white); }
+
+/* Top-rule accent (wine 1px on top — referenced in design brief) */
+.p2l-card--top-accent {
+  border-top: 2px solid var(--p2l-wine);
+}
+
+/* ----- FORM INPUTS ------------------------------------------- */
+.p2l-field { display: flex; flex-direction: column; gap: 8px; }
+
+.p2l-label {
+  font-family: var(--p2l-font-body);
+  font-size: var(--p2l-size-caption);
+  font-weight: 600;
+  color: var(--p2l-charcoal);
+  letter-spacing: 0.02em;
+}
+
+.p2l-input,
+.p2l-textarea,
+.p2l-select {
+  font-family: var(--p2l-font-body);
+  font-size: 1rem;
+  line-height: 1.4;
+  color: var(--p2l-charcoal);
+  background: var(--p2l-bg-card);
+  border: 1px solid var(--p2l-rule);
+  border-radius: var(--p2l-radius-sm);
+  padding: 14px 16px;
+  width: 100%;
+  transition: border-color var(--p2l-dur-fast) var(--p2l-ease-out),
+              box-shadow var(--p2l-dur-fast) var(--p2l-ease-out);
+}
+.p2l-input::placeholder { color: var(--p2l-fg-muted); }
+.p2l-input:hover { border-color: var(--p2l-gold); }
+.p2l-input:focus,
+.p2l-textarea:focus,
+.p2l-select:focus {
+  outline: none;
+  border-color: var(--p2l-teal);
+  box-shadow: 0 0 0 3px rgba(14, 110, 117, 0.18);
+}
+
+.p2l-textarea { min-height: 120px; resize: vertical; }
+
+.p2l-help {
+  font-size: var(--p2l-size-caption);
+  color: var(--p2l-fg-muted);
+}
+
+/* ----- LAYOUT HELPERS ---------------------------------------- */
+.p2l-container {
+  max-width: var(--p2l-measure-page);
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 40px);
+}
+.p2l-prose { max-width: var(--p2l-measure-prose); margin: 0 auto; }
+
+.p2l-section { padding-block: var(--p2l-section-y); }
+.p2l-section--tight { padding-block: var(--p2l-section-y-tight); }
+.p2l-section--wine  { background: var(--p2l-wine-soft); }
+.p2l-section--deep  { background: var(--p2l-wine); color: var(--p2l-warm-white); }
+.p2l-section--gold-rule { border-top: 1px solid var(--p2l-gold); border-bottom: 1px solid var(--p2l-gold); }
+
+.p2l-rule {
+  border: 0;
+  height: 1px;
+  background: var(--p2l-rule);
+  margin: var(--p2l-space-7) 0;
+}
+.p2l-rule--gold { background: var(--p2l-gold); }
+
+/* Numbered editorial list (gold 01 / 02 / 03) */
+.p2l-numbered { display: grid; gap: var(--p2l-space-7); }
+.p2l-numbered__item { display: grid; gap: var(--p2l-space-3); }
+.p2l-numbered__num {
+  font-family: var(--p2l-font-display);
+  font-weight: 500;
+  font-size: 2.25rem;
+  color: var(--p2l-gold);
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+
+/* Footer-style nav links list */
+.p2l-list-clean { list-style: none; padding: 0; margin: 0; }
+
+/* Tag for prices etc. */
+.p2l-price {
+  font-family: var(--p2l-font-display);
+  font-weight: 600;
+  color: var(--p2l-wine);
+  font-size: 2rem;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+.p2l-price__per {
+  font-family: var(--p2l-font-body);
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: var(--p2l-fg-muted);
+  letter-spacing: 0;
+}

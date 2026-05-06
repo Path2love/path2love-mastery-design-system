@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The pattern isn't the person you keep meeting. Path2Love Mastery.</title>
+<link rel="stylesheet" href="../../../colors_and_type.css">
+<link rel="stylesheet" href="../../../components.css">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../pages.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+function SiteHeader() {
+  const links = [
+    { href: "../index.html", label: "Home" },
+    { href: "../about.html", label: "About" },
+    { href: "../work-with-me.html", label: "Work With Me" },
+    { href: "./index.html", label: "Blog" },
+    { href: "../resources.html", label: "Resources" },
+  ];
+  return (
+    <header className="site-header"><div className="site-header__inner">
+      <a href="../index.html" className="site-header__brand"><img src="../../../assets/logo.png" alt="Path2Love Mastery" /></a>
+      <nav className="site-nav">{links.map(l => <a key={l.label} href={l.href}>{l.label}</a>)}
+        <a href="../index.html#dna" className="p2l-btn p2l-btn--primary p2l-btn--sm site-nav__cta">Take the Quiz</a>
+      </nav>
+    </div></header>
+  );
+}
+function Post() {
+  return (
+    <React.Fragment>
+      <SiteHeader />
+      <main>
+        <section className="post-hero" data-screen-label="Post hero">
+          <div className="post-hero__inner">
+            <div className="meta">PATTERNS . 6 MIN READ</div>
+            <h1 className="p2l-display">The pattern isn't the person you keep meeting.</h1>
+            <p className="lede">Six weeks in. Same dynamic. Different hair. The wiring underneath has a name. Here's how to find it.</p>
+          </div>
+        </section>
+        <article className="post-body" data-screen-label="Post body">
+          <div className="post-body__inner">
+            <p>You meet someone. The first three weeks are great. Around week six, something shifts. The pace, the tone, the energy. By week eight you're back in the dynamic you swore last time would be the last time.</p>
+            <p>Different person. Same moment. The same pullback, or the same overgiving, or the same wall going up faster than you can name it.</p>
+            <h2 className="p2l-h2">The story you tell about it is wrong.</h2>
+            <p>The story usually goes like this. They were emotionally unavailable. They had baggage. The timing was off. The chemistry was wrong. All of those can be partly true and still miss the thing that's actually running.</p>
+            <blockquote>The wiring you bring to the room is doing more work than the room is.</blockquote>
+            <p>If the same shape keeps showing up across very different people, the variable that stays constant is you. Not as a flaw. As a pattern. A learned response built early, rehearsed often, and now running by default in the moment connection actually deepens.</p>
+            <h2 className="p2l-h2">The pattern has a name.</h2>
+            <p>Avoidant-pursuer is the most common one. One person leans in when things get close. The other person pulls back. The chase, the retreat, the chase again. It feels like a personality clash. It's a nervous system loop.</p>
+            <p>Once you can name the pattern, you can do something other than be inside it. That is the whole game.</p>
+            <h2 className="p2l-h2">The next move.</h2>
+            <p>The fastest way to find the one running for you is the Relationship DNA Assessment. Eight minutes, ten questions, a personalised result that names the pattern and gives you a 30-day plan for what to do about it. It's free.</p>
+            <a href="../index.html#dna" className="p2l-btn p2l-btn--primary p2l-btn--lg" style={{marginTop: 24}}>Take the Assessment</a>
+          </div>
+        </article>
+      </main>
+    </React.Fragment>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<Post />);
+</script>
+</body>
+</html>

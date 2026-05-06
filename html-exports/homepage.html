@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intelligent Relationship Systems for Professionals | Path2Love Mastery</title>
+  <meta name="description" content="Dismantle hidden relationship patterns blocking lasting love. Relationship intelligence coaching for accomplished singles and couples.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --p2l-wine: #691D33;
+      --p2l-teal: #0E6E75;
+      --p2l-gold: #C4975A;
+      --p2l-white: #FAF8F5;
+      --p2l-charcoal: #2D2D2D;
+      --space-sm: 12px;
+      --space-md: 16px;
+      --space-lg: 24px;
+      --space-xl: 32px;
+      --space-2xl: 48px;
+      --space-3xl: 64px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--p2l-charcoal);
+      line-height: 1.6;
+      background: var(--p2l-white);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      padding: var(--space-3xl) var(--space-lg);
+      background: linear-gradient(180deg, var(--p2l-white) 0%, #FBF9F6 100%);
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: var(--space-lg);
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .p2l-eyebrow {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: var(--p2l-teal);
+      text-transform: uppercase;
+      margin-bottom: var(--space-md);
+    }
+
+    .p2l-display {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 8vw, 3.5rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--p2l-wine);
+      margin: var(--space-lg) 0;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .p2l-lead {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.25rem;
+      line-height: 1.6;
+      color: var(--p2l-charcoal);
+      max-width: 720px;
+      margin: var(--space-lg) auto;
+      opacity: 0.95;
+    }
+
+    .support {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--p2l-charcoal);
+      opacity: 0.85;
+      max-width: 640px;
+      margin: var(--space-md) auto;
+    }
+
+    .microcopy {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.875rem;
+      color: var(--p2l-teal);
+      margin-top: var(--space-lg);
+      opacity: 0.9;
+    }
+
+    /* BUTTONS */
+    .ctas {
+      display: flex;
+      justify-content: center;
+      gap: var(--space-md);
+      margin-top: var(--space-2xl);
+      flex-wrap: wrap;
+    }
+
+    .p2l-btn {
+      padding: var(--space-md) var(--space-2xl);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 220ms cubic-bezier(0.22, 0.61, 0.36, 1);
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .p2l-btn--primary {
+      background-color: var(--p2l-wine);
+      color: var(--p2l-white);
+    }
+
+    .p2l-btn--primary:hover {
+      background-color: #571028;
+      box-shadow: 0 8px 20px rgba(105, 29, 51, 0.2);
+      transform: translateY(-2px);
+    }
+
+    .p2l-btn--primary:active {
+      transform: translateY(1px);
+    }
+
+    .p2l-btn--lg {
+      padding: 16px 32px;
+      font-size: 1.125rem;
+    }
+
+    /* LETTER SECTION */
+    .letter {
+      padding: var(--space-3xl) var(--space-lg);
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .letter-content {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.8;
+      color: var(--p2l-charcoal);
+    }
+
+    .letter-content p {
+      font-size: 1.125rem;
+      margin-bottom: var(--space-lg);
+      opacity: 0.95;
+    }
+
+    .signature {
+      margin-top: var(--space-2xl);
+      font-style: italic;
+      color: var(--p2l-teal);
+    }
+
+    /* RECOGNITION SECTION */
+    .recognition {
+      padding: var(--space-3xl) var(--space-lg);
+      background: var(--p2l-white);
+    }
+
+    .p2l-h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.75rem, 5vw, 2.25rem);
+      font-weight: 700;
+      color: var(--p2l-wine);
+      margin-bottom: var(--space-2xl);
+      text-align: center;
+    }
+
+    .recognition-list {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      gap: var(--space-2xl);
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .recognition-list li {
+      display: flex;
+      gap: var(--space-lg);
+      align-items: flex-start;
+    }
+
+    .number {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--p2l-gold);
+      flex-shrink: 0;
+    }
+
+    .recognition-list p {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--p2l-charcoal);
+      margin: 0;
+    }
+
+    /* DNA SECTION */
+    .dna-section {
+      padding: var(--space-3xl) var(--space-lg);
+      background: linear-gradient(180deg, var(--p2l-white) 0%, rgba(200, 151, 90, 0.05) 100%);
+    }
+
+    .section-intro {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.25rem;
+      color: var(--p2l-teal);
+      text-align: center;
+      margin-bottom: var(--space-2xl);
+    }
+
+    .dna-content {
+      max-width: 640px;
+      margin: 0 auto var(--space-2xl);
+    }
+
+    .dna-content p {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--p2l-charcoal);
+      margin-bottom: var(--space-md);
+    }
+
+    .dna-list {
+      list-style: none;
+      padding: 0;
+      margin: var(--space-lg) 0 var(--space-2xl);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .dna-list li {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      color: var(--p2l-charcoal);
+      padding-left: var(--space-lg);
+      position: relative;
+    }
+
+    .dna-list li:before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.5em;
+      width: 6px;
+      height: 6px;
+      background-color: var(--p2l-gold);
+      border-radius: 50%;
+    }
+
+    .emphasis {
+      font-weight: 600;
+      color: var(--p2l-wine);
+      margin-top: var(--space-lg);
+    }
+
+    /* METHOD SECTION */
+    .method {
+      padding: var(--space-3xl) var(--space-lg);
+      background: var(--p2l-white);
+    }
+
+    .phases-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: var(--space-2xl);
+      max-width: 1000px;
+      margin: var(--space-2xl) auto 0;
+    }
+
+    .phase {
+      padding: var(--space-2xl);
+      border-top: 3px solid var(--p2l-gold);
+      background: rgba(255, 255, 255, 0.5);
+      transition: all 220ms cubic-bezier(0.22, 0.61, 0.36, 1);
+    }
+
+    .phase:hover {
+      box-shadow: 0 8px 20px rgba(105, 29, 51, 0.08);
+      transform: translateY(-4px);
+    }
+
+    .phase h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--p2l-wine);
+      margin-bottom: var(--space-md);
+    }
+
+    .phase p {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--p2l-charcoal);
+      margin: 0;
+    }
+
+    /* LMIQ TEASER */
+    .lmiq-teaser {
+      padding: var(--space-3xl) var(--space-lg);
+      background: linear-gradient(135deg, var(--p2l-white) 0%, rgba(14, 110, 117, 0.03) 100%);
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .teaser-lead {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--p2l-wine);
+      margin: var(--space-2xl) 0 var(--space-lg);
+      line-height: 1.6;
+    }
+
+    .lmiq-teaser p {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--p2l-charcoal);
+      margin-bottom: var(--space-lg);
+    }
+
+    .launch-note {
+      font-size: 0.95rem;
+      color: var(--p2l-teal);
+      margin-top: var(--space-2xl);
+    }
+
+    /* FINAL CTA */
+    .final-cta {
+      padding: var(--space-3xl) var(--space-lg);
+      background: var(--p2l-wine);
+      color: var(--p2l-white);
+      text-align: center;
+    }
+
+    .final-cta .p2l-h2 {
+      color: var(--p2l-white);
+    }
+
+    .final-cta .section-intro {
+      color: var(--p2l-gold);
+    }
+
+    .final-cta .p2l-btn--primary {
+      background-color: var(--p2l-gold);
+      color: var(--p2l-wine);
+    }
+
+    .final-cta .p2l-btn--primary:hover {
+      background-color: #E5A866;
+      box-shadow: 0 8px 20px rgba(196, 151, 90, 0.3);
+    }
+
+    /* FOOTER */
+    .site-footer {
+      padding: var(--space-2xl) var(--space-lg);
+      background: var(--p2l-charcoal);
+      color: var(--p2l-white);
+      text-align: center;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .footer-nav {
+      display: flex;
+      justify-content: center;
+      gap: var(--space-2xl);
+      flex-wrap: wrap;
+      margin-bottom: var(--space-lg);
+    }
+
+    .footer-nav a {
+      color: var(--p2l-white);
+      text-decoration: none;
+      font-size: 0.95rem;
+      opacity: 0.85;
+      transition: opacity 220ms;
+    }
+
+    .footer-nav a:hover {
+      opacity: 1;
+    }
+
+    .copyright {
+      font-size: 0.875rem;
+      opacity: 0.7;
+      margin: 0;
+    }
+
+    /* CONTAINER */
+    .p2l-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-left: var(--space-lg);
+      padding-right: var(--space-lg);
+    }
+
+    /* ACCESSIBILITY */
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .hero {
+        animation: none;
+      }
+
+      .phase:hover {
+        transform: none;
+      }
+
+      .p2l-btn:hover {
+        transform: none;
+      }
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .hero {
+        padding: var(--space-2xl) var(--space-lg);
+        min-height: auto;
+      }
+
+      .p2l-display {
+        font-size: clamp(1.75rem, 6vw, 2.5rem);
+      }
+
+      .p2l-lead {
+        font-size: 1.125rem;
+      }
+
+      .letter {
+        padding: var(--space-2xl) var(--space-lg);
+      }
+
+      .letter-content p {
+        font-size: 1rem;
+      }
+
+      .phases-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-nav {
+        gap: var(--space-lg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="p2l-page home-page">
+    <!-- HERO -->
+    <section class="hero p2l-container" id="top">
+      <span class="p2l-eyebrow">PATH2LOVE MASTERY</span>
+      <h1 class="p2l-display">
+        Intelligent Relationship Systems for Professionals Who Are Done Hitting the Same Walls in Love.
+      </h1>
+      <p class="p2l-lead">
+        The pattern repeating in your love life isn't a character flaw. It's a wiring issue. And wiring can be rewritten.
+      </p>
+      <p class="support">
+        Relationship intelligence for accomplished singles and couples ready to stop repeating and start rebuilding.
+      </p>
+      <div class="ctas">
+        <a href="#dna" class="p2l-btn p2l-btn--primary p2l-btn--lg">
+          Take the free Relationship DNA Assessment
+        </a>
+      </div>
+      <p class="microcopy">8 minutes. Personalized results. You keep them either way.</p>
+    </section>
+
+    <!-- LETTER FROM ALISON -->
+    <section class="letter p2l-container" id="letter">
+      <div class="letter-content">
+        <p>
+          You know how to set a goal and reach it. The parts of your life you've built are the proof.
+        </p>
+        <p>
+          And somehow, love is the part that keeps not working the way the rest of your life does. Different person, different timing, same moment. The same pullback. The same overgiving. The same wall.
+        </p>
+        <p>
+          That's not a character flaw. That's a pattern. Patterns are just learned responses. Once you name the one running the show, you can work with it instead of against it.
+        </p>
+        <p>
+          That's what we do here.
+        </p>
+        <p class="signature">
+          <em>Alison Verge, Relationship Intelligence Coach</em>
+        </p>
+      </div>
+    </section>
+
+    <!-- IF YOU'VE BEEN HERE -->
+    <section class="recognition p2l-container" id="recognition">
+      <h2 class="p2l-h2">If any of this sounds familiar, you're in the right place.</h2>
+      <ul class="recognition-list">
+        <li>
+          <span class="number">01.</span>
+          <p>You've read the books. You've done the inner work. You know your attachment style. Every time someone promising shows up, the walls still go up.</p>
+        </li>
+        <li>
+          <span class="number">02.</span>
+          <p>You want a partner who fits the life you actually live. Not someone to complete you. Someone who can keep up.</p>
+        </li>
+        <li>
+          <span class="number">03.</span>
+          <p>You're tired of trying. Not because you don't want love. Because nothing you've tried actually sticks.</p>
+        </li>
+        <li>
+          <span class="number">04.</span>
+          <p>You're in a relationship that quietly slid from connected to coexisting. You want it back.</p>
+        </li>
+        <li>
+          <span class="number">05.</span>
+          <p>You know how to set a goal and reach it in every other part of your life. Love is the one place that doesn't work the same way.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- FREE STARTING POINT -->
+    <section class="dna-section p2l-container" id="dna">
+      <h2 class="p2l-h2">Start with your Relationship DNA.</h2>
+      <p class="section-intro">Eight minutes. Personalized blueprint. Instant results.</p>
+
+      <div class="dna-content">
+        <p>The free Relationship DNA Assessment maps:</p>
+        <ul class="dna-list">
+          <li>Your attachment pattern in plain language</li>
+          <li>Your primary love block</li>
+          <li>Which phase of L.O.V.E. Engineering you start in</li>
+          <li>The three shifts that change your pattern fastest</li>
+        </ul>
+        <p class="emphasis">You keep the results whether you join anything else or not.</p>
+      </div>
+
+      <div class="ctas">
+        <a href="#assessment" class="p2l-btn p2l-btn--primary p2l-btn--lg">
+          Take the DNA Assessment
+        </a>
+      </div>
+    </section>
+
+    <!-- THE METHOD -->
+    <section class="method p2l-container" id="method">
+      <h2 class="p2l-h2">L.O.V.E. Engineering. A system for people who think in systems.</h2>
+
+      <div class="phases-grid">
+        <div class="phase">
+          <h3>Phase L. Learn and Leverage</h3>
+          <p>See your pattern clearly for the first time. Stop guessing. Start understanding.</p>
+        </div>
+        <div class="phase">
+          <h3>Phase O. Overcome and Optimize</h3>
+          <p>Clear the blocks that show up when things get real. Pattern interrupts. Nervous system reset.</p>
+        </div>
+        <div class="phase">
+          <h3>Phase V. Visualize and Validate</h3>
+          <p>Design the partnership you actually want. With non-negotiables you can name.</p>
+        </div>
+        <div class="phase">
+          <h3>Phase E. Engage and Evolve</h3>
+          <p>Build it. Keep building it. Conflict. Repair. Intimacy. For years.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LMIQ TEASER -->
+    <section class="lmiq-teaser p2l-container" id="lmiq">
+      <h2 class="p2l-h2">Love Mastery IQ. Where love meets intelligence.</h2>
+
+      <p class="teaser-lead">
+        Most relationship coaching fails because it relies on willpower. Love Mastery IQ upgrades your system instead.
+      </p>
+
+      <p>
+        Singles and couples learn together. Same wiring. Different chapters. Same results.
+      </p>
+
+      <p class="launch-note">
+        Opening Summer 2026. Waitlist members get first access to Founding pricing: $47 per month locked for life.
+      </p>
+
+      <div class="ctas">
+        <a href="waitlist.html" class="p2l-btn p2l-btn--primary p2l-btn--lg">
+          Join the LMIQ Waitlist
+        </a>
+      </div>
+    </section>
+
+    <!-- FINAL CTA BAND -->
+    <section class="final-cta p2l-container" id="final-cta">
+      <h2 class="p2l-h2">The love life you want won't happen by accident.</h2>
+      <p class="section-intro">
+        Start with the free Relationship DNA Assessment. Then decide what comes next.
+      </p>
+      <div class="ctas">
+        <a href="#assessment" class="p2l-btn p2l-btn--primary p2l-btn--lg">
+          Take the DNA Assessment
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <nav class="footer-nav">
+        <a href="about.html">About Alison</a>
+        <a href="resources.html">Resources</a>
+        <a href="waitlist.html">LMIQ Waitlist</a>
+        <a href="#contact">Contact</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </nav>
+      <p class="copyright">
+        © Path2Love Mastery 2026. All rights reserved.
+      </p>
+    </footer>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resources. Path2Love Mastery.</title>
+<link rel="stylesheet" href="../../colors_and_type.css">
+<link rel="stylesheet" href="../../components.css">
+<link rel="stylesheet" href="./site.css">
+<link rel="stylesheet" href="./pages.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel" src="./SiteHeader.jsx"></script>
+<script type="text/babel" src="./SiteFooter.jsx"></script>
+<script type="text/babel">
+const resources = [
+  { cover: "Relationship DNA Assessment", coverCls: "", price: "Free.", title: "Relationship DNA Assessment", body: "Eight-minute assessment that names the pattern running underneath your love life.", cta: "Take it now", href: "index.html#dna" },
+  { cover: "Breakthrough Kit", coverCls: "res-card__cover--gold", price: "$97.", title: "Breakthrough Kit", body: "Twelve nervous-system practices, the avoidant-pursuer field guide, and 30 boundary scripts.", cta: "Get the kit", href: "work-with-me.html" },
+  { cover: "Sanctuary Bundle", coverCls: "res-card__cover--wine", price: "$197.", title: "Sanctuary Bundle", body: "Everything in the Breakthrough Kit plus the 21-day Sanctuary practice library.", cta: "Get the bundle", href: "work-with-me.html" },
+  { cover: "Pattern Interrupt Worksheet", coverCls: "res-card__cover--teal", price: "Free.", title: "Pattern Interrupt Worksheet", body: "A one-page worksheet to use the next time the moment lands and the old pattern wants to run.", cta: "Download free", href: "#" },
+  { cover: "30 Boundary Scripts", coverCls: "res-card__cover--gold", price: "Free preview.", title: "30 Boundary Scripts (preview)", body: "A preview of five scripts from the full Boundary Scripts Library inside the Breakthrough Kit.", cta: "Read preview", href: "#" },
+  { cover: "Reading List", coverCls: "", price: "Free.", title: "Curated Reading List", body: "The eleven books Alison sends new clients before any work begins.", cta: "Get the list", href: "#" },
+  { cover: "Sanctuary Audio", coverCls: "res-card__cover--wine", price: "Free.", title: "Sanctuary Opening Audio", body: "A 12-minute audio practice to take the edge off after a hard conversation.", cta: "Listen now", href: "#" },
+  { cover: "LMIQ Waitlist", coverCls: "res-card__cover--teal", price: "Free.", title: "Love Mastery IQ Waitlist", body: "Get first access to the Founding 100 when the membership opens Summer 2026.", cta: "Join waitlist", href: "index.html#lmiq" },
+];
+
+function ResourcesPage() {
+  return (
+    <React.Fragment>
+      <SiteHeader />
+      <main>
+        <section className="res-hero" data-screen-label="Resources hero">
+          <div className="res-hero__inner">
+            <span className="p2l-eyebrow">RESOURCES</span>
+            <h1 className="p2l-h1" style={{marginTop: 14}}>Practical tools for the work between sessions.</h1>
+            <p>Free worksheets, audio practices, reading lists, and digital products. Everything is built around the same arc: name the pattern, interrupt it, and design what you actually want instead.</p>
+          </div>
+        </section>
+        <section className="res-grid-section" data-screen-label="Resources grid">
+          <div className="res-grid">
+            {resources.map((r, i) => (
+              <div key={i} className="res-card">
+                <div className={"res-card__cover " + (r.coverCls || "")}>{r.cover}</div>
+                <div className="res-card__body">
+                  <h3>{r.title}</h3>
+                  <div className="price">{r.price}</div>
+                  <p>{r.body}</p>
+                </div>
+                <div className="res-card__foot">
+                  <a href={r.href} className="p2l-btn p2l-btn--secondary">{r.cta}</a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      </main>
+      <SiteFooter />
+    </React.Fragment>
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<ResourcesPage />);
+</script>
+</body>
+</html>

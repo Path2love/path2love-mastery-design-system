@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Inputs</title><link rel="stylesheet" href="_shell.css">
+<style>
+  body{padding:24px;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;}
+</style>
+</head><body>
+<div class="grid">
+  <div class="p2l-field">
+    <label class="p2l-label">First name</label>
+    <input class="p2l-input" placeholder="Your first name" />
+    <span class="p2l-help">As you'd like us to greet you in email.</span>
+  </div>
+  <div class="p2l-field">
+    <label class="p2l-label">Email</label>
+    <input class="p2l-input" type="email" placeholder="you@example.com" value="alison@path2lovemastery.com" />
+  </div>
+  <div class="p2l-field">
+    <label class="p2l-label">Topic</label>
+    <select class="p2l-select"><option>Working with Alison</option><option>LMIQ waitlist</option><option>Press &amp; podcast</option></select>
+  </div>
+  <div class="p2l-field">
+    <label class="p2l-label">Focused state</label>
+    <input class="p2l-input" autofocus value="2px teal focus ring" />
+  </div>
+  <div class="p2l-field" style="grid-column:1 / -1;">
+    <label class="p2l-label">Message</label>
+    <textarea class="p2l-textarea" placeholder="What's on your mind?"></textarea>
+  </div>
+</div>
+</body></html>
